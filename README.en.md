@@ -91,6 +91,8 @@ dotnet run --project "Jogo da Adivinhação/Jogo da Adivinhação.csproj"
 
 You can also open `Jogo da Adivinhação.slnx` in a compatible .NET IDE.
 
+The command above is the local demonstration: the game runs interactively in the terminal. No `.env` file or database is required. The banner and logo are brand assets, not gameplay screenshots.
+
 ## 10 · Automated Tests
 
 The repository contains a separate test project under `Jogo da Adivinhação.Tests/`. Run the solution's tests with:
@@ -135,6 +137,8 @@ The exercise favors small incremental changes: preserve expected behavior, rejec
 
 This is a small learning exercise. It is not an online game and does not include accounts, networking, persistence, multiplayer or production infrastructure.
 
+The documentation is available in English and Brazilian Portuguese; the terminal prompts are in Portuguese.
+
 ## 17 · Documentation and Engineering Principles
 
 - [Project structure](docs/project-structure.md).
@@ -145,5 +149,7 @@ This is a small learning exercise. It is not an online game and does not include
 The project prioritizes simplicity, readability, input validation and separation of game logic.
 
 ## 18 · License and Attribution
+
+When proposing changes, describe the goal and the validation performed. Add tests when changing game behavior, and do not commit credentials or tokens.
 
 See [LICENSE.txt](LICENSE.txt) for the repository license and applicable terms.

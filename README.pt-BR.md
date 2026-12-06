@@ -102,6 +102,8 @@ dotnet run --project "Jogo da Adivinhação/Jogo da Adivinhação.csproj"
 
 Também é possível abrir `Jogo da Adivinhação.slnx` em uma IDE compatível com .NET.
 
+O comando acima é a demonstração local: o jogo roda de forma interativa no terminal. Não é necessário configurar arquivo `.env` ou banco de dados. O banner e o logotipo são elementos de identidade visual, não capturas do jogo.
+
 ## 12 · Testes automatizados
 
 O repositório contém um projeto de testes separado em `Jogo da Adivinhação.Tests/`. Execute os testes a partir da raiz:
@@ -145,7 +147,11 @@ O exercício favorece mudanças pequenas e incrementais: preservar o comportamen
 
 Este é um exercício de aprendizagem. Não inclui contas, rede, persistência, multiplayer ou infraestrutura online. Melhorias futuras devem permanecer proporcionais ao objetivo didático do projeto.
 
+A documentação está disponível em português e inglês; os textos apresentados no terminal são em português.
+
 ## 18 · Documentação e licença
+
+Ao propor mudanças, descreva o objetivo e a validação realizada. Inclua testes ao alterar o comportamento do jogo e não envie credenciais nem tokens.
 
 - [Organização de arquivos](docs/project-structure.md).
 - [Identidade visual](docs/brand/README.md).
