@@ -152,6 +152,10 @@ The project prioritizes simplicity, readability, input validation and separation
 
 When proposing changes, describe the goal and the validation performed. Add tests when changing game behavior, and do not commit credentials or tokens.
 
+- [Contributing guide](CONTRIBUTING.md) for game changes, validation, and PRs.
+- [Code of conduct](CODE_OF_CONDUCT.md) for participation and private conduct reports.
+- [Security policy](SECURITY.md) for confidential reports.
+
 See [LICENSE.txt](LICENSE.txt) for the repository license and applicable terms.
 
 

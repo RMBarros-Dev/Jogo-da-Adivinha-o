@@ -158,6 +158,10 @@ Ao propor mudanças, descreva o objetivo e a validação realizada. Inclua teste
 - [Banner SVG](assets/brand/banner.svg) e [logotipo SVG](assets/brand/logo.svg).
 - [Projeto .NET](Jogo%20da%20Adivinha%C3%A7%C3%A3o/Jogo%20da%20Adivinha%C3%A7%C3%A3o.csproj).
 
+- [Guia de contribuição](CONTRIBUTING.md) para alterações no jogo, validação e PRs.
+- [Código de conduta](CODE_OF_CONDUCT.md) para participação e relatos privados.
+- [Política de segurança](SECURITY.md) para relatos confidenciais.
+
 Consulte [LICENSE.txt](LICENSE.txt) para os termos da licença.
 
 
