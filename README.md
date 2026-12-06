@@ -1,106 +1,92 @@
-<p align="right"><strong>Idioma:</strong> <a href="README.md">Português (Brasil)</a> · <a href="README.en.md">English</a></p>
+<p align="right"><strong>Language:</strong> <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.md">English</a></p>
 
-<p align="center"><img src="assets/brand/banner.svg" alt="Jogo da Adivinhação — identidade visual" width="100%" /></p>
-<p align="center"><img src="assets/brand/logo.svg" alt="Logotipo do Jogo da Adivinhação" width="76" /></p>
-<h1 align="center">Jogo da Adivinhação</h1>
-<p align="center"><strong>Jogo de terminal para praticar fundamentos de programação e orientação a objetos em C#.</strong></p>
+<p align="center"><img src="assets/brand/banner.svg" alt="Guessing Game banner" width="100%" /></p>
+<p align="center"><img src="assets/brand/logo.svg" alt="Guessing Game logo" width="76" /></p>
+<h1 align="center">Guessing Game</h1>
+<p align="center"><strong>Think. Compare. Discover.</strong><br/>A console game for practicing logic, input validation and object-oriented C#.</p>
 <p align="center">
-  <img src="https://img.shields.io/badge/C%23-.NET%2010-512BD4?logo=dotnet&logoColor=white" alt="C# .NET 10" />
+  <img src="https://img.shields.io/badge/C%23-.NET%2010-512BD4?logo=dotnet&logoColor=white" alt="C sharp .NET 10" />
   <img src="https://img.shields.io/badge/Platform-Console-334155" alt="Console" />
-  <a href="https://github.com/RMBarros-Dev/Jogo-da-Adivinha-o/actions/workflows/ci.yml"><img src="https://github.com/RMBarros-Dev/Jogo-da-Adivinha-o/actions/workflows/ci.yml/badge.svg?branch=master" alt="Status da CI" /></a>
-  <a href="https://github.com/RMBarros-Dev/Jogo-da-Adivinha-o/actions/workflows/codeql.yml"><img src="https://github.com/RMBarros-Dev/Jogo-da-Adivinha-o/actions/workflows/codeql.yml/badge.svg?branch=master" alt="Status do CodeQL" /></a>
+  <a href="https://github.com/RMBarros-Dev/Jogo-da-Adivinha-o/actions/workflows/ci.yml"><img src="https://github.com/RMBarros-Dev/Jogo-da-Adivinha-o/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI status" /></a>
+  <a href="https://github.com/RMBarros-Dev/Jogo-da-Adivinha-o/actions/workflows/codeql.yml"><img src="https://github.com/RMBarros-Dev/Jogo-da-Adivinha-o/actions/workflows/codeql.yml/badge.svg?branch=master" alt="CodeQL status" /></a>
 </p>
 
-## Índice
+## Contents
 
-- [01 · Contexto e posicionamento](#01--contexto-e-posicionamento)
-- [02 · Demonstração real e referências visuais](#02--demonstracao-real-e-referencias-visuais)
-- [03 · Funcionalidades e estado de implementação](#03--funcionalidades-e-estado-de-implementacao)
-- [04 · Arquitetura geral](#04--arquitetura-geral)
-- [05 · Stack tecnológica](#05--stack-tecnologica)
-- [06 · Estrutura de diretórios](#06--estrutura-de-diretorios)
-- [07 · Pré-requisitos e instalação](#07--pre-requisitos-e-instalacao)
-- [08 · Configuração de ambiente e dados](#08--configuracao-de-ambiente-e-dados)
-- [09 · Guia de utilização](#09--guia-de-utilizacao)
-- [10 · Testes e qualidade](#10--testes-e-qualidade)
-- [11 · Internacionalização e localização](#11--internacionalizacao-e-localizacao)
-- [12 · Deploy e infraestrutura](#12--deploy-e-infraestrutura)
-- [13 · Segurança e limitações](#13--seguranca-e-limitacoes)
-- [14 · Documentação complementar](#14--documentacao-complementar)
-- [15 · Contribuição, licença e créditos](#15--contribuicao-licenca-e-creditos)
+- [01 · Context and project positioning](#01--context-and-project-positioning)
+- [02 · Local demonstration and visual references](#02--local-demonstration-and-visual-references)
+- [03 · Features and rules](#03--features-and-rules)
+- [04 · System architecture](#04--system-architecture)
+- [05 · Technology stack and programming concepts](#05--technology-stack-and-programming-concepts)
+- [06 · Directory structure](#06--directory-structure)
+- [07 · Prerequisites and installation](#07--prerequisites-and-installation)
+- [08 · Environment and data configuration](#08--environment-and-data-configuration)
+- [09 · User guide](#09--user-guide)
+- [10 · Testing and quality](#10--testing-and-quality)
+- [11 · Languages and localization](#11--languages-and-localization)
+- [12 · Deployment and infrastructure](#12--deployment-and-infrastructure)
+- [13 · Security and limitations](#13--security-and-limitations)
+- [14 · Additional documentation](#14--additional-documentation)
+- [15 · Contribution, license and credits](#15--contribution-license-and-credits)
 
-## 01 · Contexto e posicionamento
+## 01 · Context and project positioning
 
+### Overview
 
+A small .NET console game in which the player tries to discover a randomly selected integer. The project is an educational exercise focused on logic, input handling and class organization.
 
-### Visão geral
+## 02 · Local demonstration and visual references
 
-Aplicação de console em .NET na qual a pessoa jogadora tenta descobrir um número inteiro sorteado. O projeto é um exercício educacional voltado à lógica, ao tratamento de entradas e à organização de classes.
+The interactive demo runs in a local terminal. Use the command in the user guide. The banner and logo are brand assets, not screenshots of the game.
 
-### Objetivo e contexto
+## 03 · Features and rules
 
-O objetivo é praticar fundamentos de programação e orientação a objetos em C#, mantendo o escopo deliberadamente pequeno. O repositório não representa um produto de entretenimento com infraestrutura ou serviços online.
+### Gameplay
 
-## 02 · Demonstração real e referências visuais
+The application selects an integer between 1 and 100. The player has up to five valid attempts and receives hints indicating whether a guess is higher or lower than the secret number. A new round can be started after the game ends.
 
-Este repositório não apresenta uma URL de demonstração web hospedada nem capturas da execução. A demonstração é local, por terminal, utilizando o comando do guia de utilização. O banner e o logotipo são elementos de identidade visual, não evidências da interface em execução.
+### Rules
 
-## 03 · Funcionalidades e estado de implementação
+- The secret number is within the inclusive range 1–100.
+- The player has five valid attempts.
+- A correct guess ends the round successfully.
+- Hints guide the next guess.
+- A new round can be started.
 
-O estado apresentado nesta seção corresponde ao escopo descrito no README e no material referenciado pelo repositório. Não equivale, por si só, a uma homologação operacional ou a uma validação independente.
+### Input Validation
 
-### Como funciona
+Values that cannot be parsed as integers or fall outside the 1–100 range are rejected without consuming an attempt. This keeps invalid input separate from a valid game guess.
 
-A aplicação sorteia um número inteiro entre 1 e 100. A pessoa jogadora tem até cinco tentativas válidas e recebe dicas que indicam se o palpite está acima ou abaixo do número secreto. Ao terminar, pode iniciar uma nova partida.
+## 04 · System architecture
 
-### Regras da partida
+### Game Logic Architecture
 
-- O número secreto está no intervalo inclusivo de 1 a 100.
-- A partida permite cinco tentativas válidas.
-- Um palpite correto encerra a partida com vitória.
-- As dicas orientam os palpites seguintes.
-- É possível iniciar uma nova partida ao final.
+The round logic is organized in a dedicated `Partida` class, while the application entry point remains separate. This separation keeps game rules distinct from terminal interaction.
 
-### Validação de entradas
+## 05 · Technology stack and programming concepts
 
-Valores que não podem ser interpretados como inteiros ou que estejam fora do intervalo de 1 a 100 são rejeitados sem consumir uma tentativa. Entradas inválidas não devem alterar o estado da partida.
+### Programming Concepts
 
-## 04 · Arquitetura geral
+- C# and .NET 10.
+- Classes and encapsulation.
+- Methods and separation of game logic.
+- Conditional statements and loops.
+- Terminal input and validation.
+- Dependency injection of a random-number generator for deterministic tests.
 
+### Technology Stack
 
-
-### Arquitetura da lógica
-
-A lógica de uma partida é organizada na classe `Partida`, enquanto o ponto de entrada permanece separado. Essa divisão mantém as regras do jogo independentes da interação com o terminal e facilita os testes.
-
-## 05 · Stack tecnológica
-
-
-
-### Conceitos praticados
-
-- C# e .NET 10.
-- Classes e encapsulamento.
-- Métodos e separação da lógica de jogo.
-- Condicionais e estruturas de repetição.
-- Leitura e validação de entradas no terminal.
-- Injeção de uma instância de `Random` para permitir testes determinísticos.
-
-### Tecnologias
-
-| Camada | Tecnologia |
+| Layer | Technology |
 |---|---|
-| Linguagem | C# |
+| Language | C# |
 | Runtime | .NET 10 |
 | Interface | Console |
-| Testes | Projeto de testes .NET separado |
-| Testabilidade | Instância de `Random` injetável |
+| Automated tests | Separate .NET test project |
+| Testability | Injectable `Random` instance |
 
-## 06 · Estrutura de diretórios
+## 06 · Directory structure
 
-
-
-### Estrutura do repositório
+### Repository Structure
 
 ```text
 Jogo-da-Adivinha-o/
@@ -112,101 +98,122 @@ Jogo-da-Adivinha-o/
 │   ├── Jogo da Adivinhação.Tests.csproj
 │   └── RegrasDaPartidaTests.cs
 ├── assets/brand/
-│   ├── banner.svg
-│   ├── logo.svg
-│   └── project-mark.svg
 ├── Jogo da Adivinhação.slnx
 └── LICENSE.txt
 ```
 
-## 07 · Pré-requisitos e instalação
+## 07 · Prerequisites and installation
 
+### Requirements
 
+- .NET 10 SDK.
+- Terminal or IDE compatible with .NET projects.
+- Git for cloning the repository.
 
-### Requisitos
+## 08 · Environment and data configuration
 
-- SDK do .NET 10.
-- Terminal ou IDE compatível com projetos .NET.
-- Git para clonar o repositório.
+Running the game does not require an `.env` file or a database. Do not commit credentials.
 
-### Instalação
+## 09 · User guide
 
-Clone o repositório e acesse a pasta:
+### Clone and Run
 
 ```bash
 git clone https://github.com/RMBarros-Dev/Jogo-da-Adivinha-o.git
 cd Jogo-da-Adivinha-o
-```
-
-## 08 · Configuração de ambiente e dados
-
-O README atual não descreve arquivo `.env` nem variáveis de ambiente específicas. Não armazene segredos no controle de versão.
-
-## 09 · Guia de utilização
-
-
-
-### Execução
-
-```bash
 dotnet run --project "Jogo da Adivinhação/Jogo da Adivinhação.csproj"
 ```
 
-Também é possível abrir `Jogo da Adivinhação.slnx` em uma IDE compatível com .NET.
+You can also open `Jogo da Adivinhação.slnx` in a compatible .NET IDE.
 
-## 10 · Testes e qualidade
+### Error Handling and Game Flow
 
+Invalid values are rejected before attempt accounting. Valid guesses update the round state and produce the appropriate hint or terminal result. Changes to these rules should be accompanied by tests.
 
+## 10 · Testing and quality
 
-### Testes automatizados
+### Automated Tests
 
-O repositório contém um projeto de testes separado em `Jogo da Adivinhação.Tests/`. Execute os testes a partir da raiz:
+The repository contains a separate test project under `Jogo da Adivinhação.Tests/`. Run the solution's tests with:
 
 ```bash
 dotnet test
 ```
 
-### Aleatoriedade determinística
+### Deterministic Randomness
 
-A lógica do jogo pode receber uma instância de `Random`. Nos testes, é possível fornecer um gerador previsível para verificar cenários de vitória, derrota e dicas sem depender de valores aleatórios imprevisíveis.
+The game logic can receive a `Random` instance. Tests can supply a predictable generator to validate win, loss and hint scenarios without depending on unpredictable random values.
 
-### Qualidade e manutenção
+### Quality and Maintainability
 
-Mantenha as regras testáveis e a interação com o terminal separada do estado da partida. Ao alterar a implementação, valide os limites do intervalo, entradas inválidas e o comportamento de reiniciar o jogo.
+Keep the rules testable and the terminal interaction separate from game state. Validate the range boundary cases, invalid input and repeat-game behavior when changing the implementation.
 
-## 11 · Internacionalização e localização
+## 11 · Languages and localization
 
-Não há pipeline de internacionalização/localização documentado neste repositório. Não se deve inferir suporte a idiomas ou variantes regionais.
+The documentation is available in Portuguese and English. This does not imply that the console interface supports multiple languages.
 
-## 12 · Deploy e infraestrutura
+## 12 · Deployment and infrastructure
 
-Deploy de serviço web não se aplica à aplicação de console descrita aqui. Não há ambiente hospedado ou processo de publicação documentado.
+The game runs locally. It does not depend on a web service or hosted production environment.
 
-## 13 · Segurança e limitações
+## 13 · Security and limitations
 
+### Known Limitations
 
+This is a small learning exercise. It is not an online game and does not include accounts, networking, persistence, multiplayer or production infrastructure.
 
-### Limitações e evolução
+## 14 · Additional documentation
 
-Este é um exercício de aprendizagem. Não inclui contas, rede, persistência, multiplayer ou infraestrutura online. Melhorias futuras devem permanecer proporcionais ao objetivo didático do projeto.
+### Documentation and Engineering Principles
 
-## 14 · Documentação complementar
+- [Project structure](docs/project-structure.md).
+- [Brand guide](docs/brand/README.md).
+- [Banner](assets/brand/banner.svg) and [logo](assets/brand/logo.svg).
+- [Project file](Jogo%20da%20Adivinha%C3%A7%C3%A3o/Jogo%20da%20Adivinha%C3%A7%C3%A3o.csproj).
 
+The project prioritizes simplicity, readability, input validation and separation of game logic.
 
+## 15 · Contribution, license and credits
 
-### Documentação e licença
+Describe the goal, affected files, and validation when proposing changes. Include tests for behavior changes and never submit credentials, tokens, or personal data.
 
-- [Organização de arquivos](docs/project-structure.md).
-- [Identidade visual](docs/brand/README.md).
-- [Banner SVG](assets/brand/banner.svg) e [logotipo SVG](assets/brand/logo.svg).
-- [Projeto .NET](Jogo%20da%20Adivinha%C3%A7%C3%A3o/Jogo%20da%20Adivinha%C3%A7%C3%A3o.csproj).
+### Development Methodology
 
-Consulte [LICENSE.txt](LICENSE.txt) para os termos da licença.
+The exercise favors small incremental changes: preserve expected behavior, reject invalid input, isolate the game rules and add tests as the logic grows.
 
-## 15 · Contribuição, licença e créditos
+### License and Attribution
 
-Ao propor alterações, descreva o objetivo, os arquivos afetados e a validação realizada. Prefira mudanças pequenas e revisáveis; inclua testes quando alterar comportamento e nunca envie credenciais, tokens ou dados pessoais.
+See [LICENSE.txt](LICENSE.txt) for the repository license and applicable terms.
 
-### Metodologia de desenvolvimento
+## Engineering Metrics
 
-O exercício favorece mudanças pequenas e incrementais: preservar o comportamento esperado, rejeitar entradas inválidas, isolar as regras da partida e acrescentar testes conforme a lógica evolui.
+<div align="center">
+  <img src="https://img.shields.io/github/stars/RMBarros-Dev/Jogo-da-Adivinha-o?style=flat-square&label=stars" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/forks/RMBarros-Dev/Jogo-da-Adivinha-o?style=flat-square&label=forks" alt="GitHub forks" />
+  <img src="https://img.shields.io/github/issues/RMBarros-Dev/Jogo-da-Adivinha-o?style=flat-square&label=open%20issues" alt="Open issues" />
+  <img src="https://img.shields.io/badge/runtime-.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
+</div>
+
+<!-- REPOSITORY_METRICS_START -->
+### Language distribution (GitHub Linguist)
+
+![Repository language distribution](assets/metrics/repository-languages.svg)
+
+| Language | Source bytes | Share |
+|---|---:|---:|
+| C# | 7,445 | 100.00% |
+
+_Total measured source bytes: 7,445. Refreshed: 2026-12-04 05:12 UTC._
+
+<!-- REPOSITORY_METRICS_END -->
+
+### Technical verification
+
+| Dimension | Implemented evidence | Measurement boundary |
+|---|---|---|
+| Runtime / language | C# on .NET 10 | Confirmed by project documentation and project file reference. |
+| Application architecture | Console entry point separated from Partida game rules | Small educational application; no service or persistence layer claimed. |
+| Automated tests | Separate .NET test project; deterministic Random injection | Run with dotnet test; no coverage percentage published. |
+| CI | [CI workflow](.github/workflows/ci.yml) | Current result is shown by the workflow badge above. |
+| Static security analysis | [CodeQL workflow](.github/workflows/codeql.yml) | Workflow execution is not a security certification. |
+| Persistence / deployment | No persistent storage or production deployment | Not applicable to this console exercise. |

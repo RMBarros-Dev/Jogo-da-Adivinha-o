@@ -1,9 +1,9 @@
-<p align="right"><strong>Language:</strong> <a href="README.md">Português (Brasil)</a> · <a href="README.en.md">English</a></p>
+<p align="right"><strong>Language:</strong> <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.md">English</a></p>
 
 <p align="center"><img src="assets/brand/banner.svg" alt="Guessing Game banner" width="100%" /></p>
 <p align="center"><img src="assets/brand/logo.svg" alt="Guessing Game logo" width="76" /></p>
 <h1 align="center">Guessing Game</h1>
-<p align="center"><strong>Console game for practicing programming fundamentals and object-oriented C#.</strong></p>
+<p align="center"><strong>Think. Compare. Discover.</strong><br/>A console game for practicing logic, input validation and object-oriented C#.</p>
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-.NET%2010-512BD4?logo=dotnet&logoColor=white" alt="C sharp .NET 10" />
   <img src="https://img.shields.io/badge/Platform-Console-334155" alt="Console" />
@@ -14,16 +14,16 @@
 ## Contents
 
 - [01 · Context and project positioning](#01--context-and-project-positioning)
-- [02 · Live demonstration and visual references](#02--live-demonstration-and-visual-references)
-- [03 · Features and implementation status](#03--features-and-implementation-status)
+- [02 · Local demonstration and visual references](#02--local-demonstration-and-visual-references)
+- [03 · Features and rules](#03--features-and-rules)
 - [04 · System architecture](#04--system-architecture)
-- [05 · Technology stack](#05--technology-stack)
+- [05 · Technology stack and programming concepts](#05--technology-stack-and-programming-concepts)
 - [06 · Directory structure](#06--directory-structure)
 - [07 · Prerequisites and installation](#07--prerequisites-and-installation)
 - [08 · Environment and data configuration](#08--environment-and-data-configuration)
 - [09 · User guide](#09--user-guide)
 - [10 · Testing and quality](#10--testing-and-quality)
-- [11 · Internationalization and localization](#11--internationalization-and-localization)
+- [11 · Languages and localization](#11--languages-and-localization)
 - [12 · Deployment and infrastructure](#12--deployment-and-infrastructure)
 - [13 · Security and limitations](#13--security-and-limitations)
 - [14 · Additional documentation](#14--additional-documentation)
@@ -31,19 +31,15 @@
 
 ## 01 · Context and project positioning
 
-
-
 ### Overview
 
 A small .NET console game in which the player tries to discover a randomly selected integer. The project is an educational exercise focused on logic, input handling and class organization.
 
-## 02 · Live demonstration and visual references
+## 02 · Local demonstration and visual references
 
-This repository does not provide a hosted web demo URL or runtime screenshots. The demonstration is local and terminal-based, using the command in the user guide. The banner and logo are brand assets, not evidence of the running interface.
+The interactive demo runs in a local terminal. Use the command in the user guide. The banner and logo are brand assets, not screenshots of the game.
 
-## 03 · Features and implementation status
-
-The status presented here reflects the scope described in the README and the material referenced by the repository. It is not, by itself, operational sign-off or independent validation.
+## 03 · Features and rules
 
 ### Gameplay
 
@@ -63,15 +59,11 @@ Values that cannot be parsed as integers or fall outside the 1–100 range are r
 
 ## 04 · System architecture
 
-
-
 ### Game Logic Architecture
 
 The round logic is organized in a dedicated `Partida` class, while the application entry point remains separate. This separation keeps game rules distinct from terminal interaction.
 
-## 05 · Technology stack
-
-
+## 05 · Technology stack and programming concepts
 
 ### Programming Concepts
 
@@ -94,8 +86,6 @@ The round logic is organized in a dedicated `Partida` class, while the applicati
 
 ## 06 · Directory structure
 
-
-
 ### Repository Structure
 
 ```text
@@ -114,13 +104,17 @@ Jogo-da-Adivinha-o/
 
 ## 07 · Prerequisites and installation
 
-
-
 ### Requirements
 
 - .NET 10 SDK.
 - Terminal or IDE compatible with .NET projects.
 - Git for cloning the repository.
+
+## 08 · Environment and data configuration
+
+Running the game does not require an `.env` file or a database. Do not commit credentials.
+
+## 09 · User guide
 
 ### Clone and Run
 
@@ -132,21 +126,11 @@ dotnet run --project "Jogo da Adivinhação/Jogo da Adivinhação.csproj"
 
 You can also open `Jogo da Adivinhação.slnx` in a compatible .NET IDE.
 
-## 08 · Environment and data configuration
-
-The current README does not describe an `.env` file or application-specific environment variables. Do not store secrets in version control.
-
-## 09 · User guide
-
-
-
 ### Error Handling and Game Flow
 
 Invalid values are rejected before attempt accounting. Valid guesses update the round state and produce the appropriate hint or terminal result. Changes to these rules should be accompanied by tests.
 
 ## 10 · Testing and quality
-
-
 
 ### Automated Tests
 
@@ -164,25 +148,21 @@ The game logic can receive a `Random` instance. Tests can supply a predictable g
 
 Keep the rules testable and the terminal interaction separate from game state. Validate the range boundary cases, invalid input and repeat-game behavior when changing the implementation.
 
-## 11 · Internationalization and localization
+## 11 · Languages and localization
 
-No internationalization/localization pipeline is documented in this repository. Support for languages or regional variants must not be inferred.
+The documentation is available in Portuguese and English. This does not imply that the console interface supports multiple languages.
 
 ## 12 · Deployment and infrastructure
 
-Web-service deployment does not apply to the console application described here. No hosted environment or publishing process is documented.
+The game runs locally. It does not depend on a web service or hosted production environment.
 
 ## 13 · Security and limitations
-
-
 
 ### Known Limitations
 
 This is a small learning exercise. It is not an online game and does not include accounts, networking, persistence, multiplayer or production infrastructure.
 
 ## 14 · Additional documentation
-
-
 
 ### Documentation and Engineering Principles
 
@@ -195,7 +175,7 @@ The project prioritizes simplicity, readability, input validation and separation
 
 ## 15 · Contribution, license and credits
 
-When proposing changes, describe the goal, affected files and validation performed. Prefer small, reviewable changes; include tests when behavior changes and never submit credentials, tokens or personal data.
+Describe the goal, affected files, and validation when proposing changes. Include tests for behavior changes and never submit credentials, tokens, or personal data.
 
 ### Development Methodology
 

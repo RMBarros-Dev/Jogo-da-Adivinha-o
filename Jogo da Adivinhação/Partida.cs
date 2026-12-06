@@ -25,7 +25,9 @@ namespace JogoAdivinhacao
             while (contador < _maxTentativas && !acertou)
             {
                 Console.Write($"Tentativa {contador + 1}: ");
-                string input = Console.ReadLine();
+                string? input = Console.ReadLine();
+                if (input is null)
+                    return;
 
                 if (int.TryParse(input, out int palpite))
                 {
