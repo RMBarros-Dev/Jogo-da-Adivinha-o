@@ -9,7 +9,10 @@ Integration: record base and head SHA, review diff and alerts, require all check
 Release: list tags, check manifest and public contract, select SemVer, update Unreleased, verify final SHA and checks, obtain publication approval. Never overwrite a tag; revert or issue a new patch.
 
 Required contexts:
-- Restore, build and run xUnit tests
+- Restore and build .NET application
 - Analyze csharp
 - Dependency security audit
 - Metrics runtime and publishing validation
+
+## Smoke test
+Run dotnet test; verify guesses at boundaries, invalid input, replay and EOF. For rollback revert the squash commit through a reviewed PR and rerun tests.
